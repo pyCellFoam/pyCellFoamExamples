@@ -4,3 +4,4 @@ latex/
 export/
 .ipynb_checkpoints/
 .venv/
+test*
